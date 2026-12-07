@@ -1,7 +1,7 @@
 #!/bin/zsh
 set -euo pipefail
 
-cd /Users/kwak/Projects/ocr-hybrid-mvp
+cd "${OCR_REPO:-$HOME/Projects/ocr-hybrid-mvp}"
 
 source .venv-mlx/bin/activate
 
